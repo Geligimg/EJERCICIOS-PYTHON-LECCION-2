@@ -4,5 +4,5 @@
 # Salida esperada: HOLA-MUNDO-DESDE-PYTHON
 
 cadena = "hola mundo desde python"
-resultado = cadena.upper().replace(" ", "")
+resultado = cadena.upper().replace(" ", "-")
 print(resultado) 

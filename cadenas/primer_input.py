@@ -3,4 +3,4 @@
 # • Consigna: pide el nombre y muestra Hola <nombre>.
 
 nombre = input ("Escribe tu nombre:")
-print(f"Hola,",{nombre})
+print(f"Hola,,{nombre}")

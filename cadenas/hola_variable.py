@@ -4,4 +4,4 @@
 # cambias el valor
 
 persona= "Pepe"
-print(f"Hola",{persona})
+print(f"Hola {persona}")

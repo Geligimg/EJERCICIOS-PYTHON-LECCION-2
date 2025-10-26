@@ -1,5 +1,5 @@
 
-# 1)3. Edad correcta
+# 1). Edad correcta
 # • Objetivo: convertir tipos.
 # • Consigna: pide año de nacimiento, conviértelo con int() y calcula edad.
 # • Referencia: conversión de tipos y int()

@@ -5,3 +5,6 @@
 
 palabra=input("Introduce una palabra o frase:")
 longitud=len(palabra)
+print(f"La palabra '{palabra}' tiene {longitud} letras.")
+
+
